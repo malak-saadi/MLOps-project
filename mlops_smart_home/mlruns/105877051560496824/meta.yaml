@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/105877051560496824
+creation_time: 1737557760104
+experiment_id: '105877051560496824'
+last_update_time: 1737557760104
+lifecycle_stage: active
+name: smart_home_activity_prediction
